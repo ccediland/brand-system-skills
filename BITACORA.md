@@ -1080,3 +1080,10 @@ Decidido: ninguna decisión de sistema — las de este repo (D-001…D-049) son 
 decisiones nuevas.
 Pendiente: nada de este encargo; sigue abierto lo que ya estaba (issue #85, stress-test v6, `OI-M`).
 Siguiente: al cerrar la próxima sesión que toque este repo, agregar su entrada aquí — sin preguntar.
+
+## 2026-12-22 18:05 · Code en la nube (dependencias con falla conocida)
+
+Hecho: `design-sync-kit` sube a esbuild 0.28 y ts-morph 29, y `tsconfig.json` dice `rootDir`: sin eso ts-morph 29 escribe los `.d.ts` en `dist/src/`. La plantilla compila y sus `.d.ts` caen donde antes.
+Decidido: nada nuevo.
+Pendiente: nada.
+**Superficie:** Code.
